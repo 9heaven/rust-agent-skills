@@ -22,8 +22,6 @@ Two skills that help an AI agent build Rust apps and write better Rust. They are
 
 ## Install
 
-While this repo is private, your GitHub login needs access to it.
-
 Claude Code:
 
 ```
