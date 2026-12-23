@@ -1,0 +1,10 @@
+[package]
+name = "game"
+version = "0.1.0"
+edition = "2024"
+[dependencies]
+bevy = { version = "0.20", default-features = false, features = ["default_app"] }
+[features]
+default = []
+client = ["bevy/2d", "bevy/ui", "bevy/audio"]
+[workspace]

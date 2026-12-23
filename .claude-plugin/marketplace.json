@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "rust-agent-skills",
+  "description": "Two agent skills for Rust: rust-app-builder picks a stack and ships desktop, mobile, web, terminal and game apps; rust-code-quality covers writing and reviewing Rust.",
+  "owner": {
+    "name": "9HEAVEN"
+  },
+  "plugins": [
+    {
+      "name": "rust-agent-skills",
+      "description": "Two agent skills for Rust: rust-app-builder picks a stack and ships desktop, mobile, web, terminal and game apps; rust-code-quality covers writing and reviewing Rust.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

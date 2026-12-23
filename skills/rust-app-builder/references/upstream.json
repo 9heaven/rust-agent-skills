@@ -1,0 +1,189 @@
+{
+  "note": "Baselines reviewed for these skills. Procedure: upstream.md. Move a baseline only with check_upstream.py --accept.",
+  "sources": {
+    "R1": {
+      "repo": "GeorgeFejer91/tauri-rust-developer-skill",
+      "commit": "42a9a9baa8e7a297d3807e86f12178eea4157057",
+      "reviewed": "2026-12-23",
+      "license": "MIT",
+      "license_files": {
+        "LICENSE": "cf68e018260f27e1791d2782341ceaee58b9144f"
+      },
+      "paths": {
+        "SKILL.md": "a2d2091d893b5ea7ce770fb858bd762f02d97064",
+        "references": "72c6b6d9d254465e044c13bf302f6d0021cfdd9e"
+      },
+      "feeds": [
+        "references/tauri.md",
+        "references/release.md"
+      ]
+    },
+    "R2": {
+      "repo": "leonardomso/rust-skills",
+      "commit": "0e94a9e517cb2539bfd30694f5d785f610c27374",
+      "reviewed": "2026-12-23",
+      "license": "MIT",
+      "license_files": {
+        "LICENSE": "3f27070705ed5427ef9fd1ddbd97957ae35ee100"
+      },
+      "paths": {
+        "SKILL.md": "444d0abfb3e128fd47cced6e08dc47b70f810657",
+        "rules": "f34dc2829a6f32a060067045b030d7f0cc5489d8"
+      },
+      "feeds": [
+        "../rust-code-quality/SKILL.md"
+      ]
+    },
+    "R3": {
+      "repo": "nodnarbnitram/claude-code-extensions",
+      "commit": "35e7f7deae689e12b94f9c242b8f59efe0f66476",
+      "reviewed": "2026-12-23",
+      "license": "MIT",
+      "license_files": {
+        "LICENSE": "5e112d1252f265ab3d97a9146bea01fcb6ff2232"
+      },
+      "paths": {
+        "plugins/cce-tauri/skills/tauri-v2": "e33bf0b70125a08985d882d1a75dc13f92d734fd"
+      },
+      "feeds": [
+        "references/tauri.md"
+      ]
+    },
+    "R4": {
+      "repo": "pledgeandgrow/pledge-skills",
+      "commit": "39dd0005cb162dea865e5c79c021ea66de1aaacb",
+      "reviewed": "2026-12-23",
+      "license": "MIT",
+      "license_files": {
+        "LICENSE": "9efd8574308925471b900cd1660088be192ddc95"
+      },
+      "paths": {
+        "skills/dioxus": "2f9df6d3b2a7a08603ce8e0dbcff81746086b194"
+      },
+      "feeds": [
+        "references/dioxus.md",
+        "templates/dioxus"
+      ]
+    },
+    "R5": {
+      "repo": "yetone/native-feel-skill",
+      "commit": "9bd88c6378e1a80a4da165f3ee7bebb761a74945",
+      "reviewed": "2026-12-23",
+      "license": "MIT",
+      "license_files": {
+        "LICENSE": "f840b8d9149480136d3a040ed1a74053bce1b20d"
+      },
+      "paths": {
+        "SKILL.md": "2143f4d88ad19a8466c8ea5eeb02461d14591326",
+        "references": "db28fbf1c1edb6c2b3ada2fbb337f5537c98101a",
+        "checklists": "450d8ac30646e34caf2015ca3be4d89848b55fa7"
+      },
+      "feeds": [
+        "references/desktop-feel.md"
+      ]
+    },
+    "S1": {
+      "repo": "longbridge/gpui-kit",
+      "commit": "268d9fb1455f91a55c7beafa437671e12b6376b7",
+      "reviewed": "2026-12-23",
+      "license": "Apache-2.0",
+      "license_files": {
+        "LICENSE-APACHE": "1e9e81e7dc6d9c0a7490c9c5debd67697284ee25"
+      },
+      "paths": {
+        "skills/gpui-kit": "8c2d62823580b07599f443a4c7de43138bab3337",
+        "skills/gpui-kit-design-guides": "4a6003cc49b2d4db0f4e51415661016176ff4229"
+      },
+      "feeds": [
+        "references/native-gui.md",
+        "templates/gpui"
+      ]
+    },
+    "S2": {
+      "repo": "slint-ui/ai-plugins",
+      "commit": "c2991ef3275c01ff92e74e44fecd623ec6aca621",
+      "reviewed": "2026-12-23",
+      "license": "GPL-3.0-only OR Slint-Royalty-free-2.0 OR Slint-Software-3.0",
+      "license_files": {},
+      "paths": {
+        "mcp/claude-skills/slint": "cd51c8d7b72d1364b2878d1e4fe5b08e9b8ab07a",
+        "mcp/guidance": "0fa0c773e9e2f525bcd62a371d2b62258d77adfa"
+      },
+      "feeds": [
+        "references/native-gui.md",
+        "templates/slint"
+      ]
+    },
+    "S3": {
+      "repo": "po4yka/rust-skills",
+      "commit": "3c5d19079456a3ef89098bb4ba8cc4a0cb6e67e0",
+      "reviewed": "2026-12-23",
+      "license": "BSD-3-Clause",
+      "license_files": {
+        "LICENSE": "ece3c1e81e25da23d733d153c83997437b208e4d"
+      },
+      "paths": {
+        "skills/rust-android-build": "86ce566af38ac8b0a6ae8323b798af803f038a9e",
+        "skills/rust-ios-build": "7130dff84120fd2c341c411c2ceb1c43953b27ff",
+        "skills/uniffi-boundary": "d2204194311cb398d1dc439ea4483a83370a83e1",
+        "skills/uniffi-packaging-versioning": "eb0c95cf08b85866b6c401a231c53957e5bc0a3e",
+        "skills/ffi-error-progress-cancel": "1687ef54940c02e26bc1115c995b6f1f9ab650bb",
+        "skills/rust-cross-compilation": "db5fc41adcf734e1bbf6f666bdfc81c86f0221b7",
+        "skills/rust-cli": "3184147a9b0dcada809d394cd8d55c1ec0067c2a",
+        "skills/rust-crate-architecture": "64272fd85f5cbec21bf73c7249a5d81fa501df8b",
+        "skills/rust-jni": "235adf63b414627dc4ef46fa9df89e0929a1fc0a",
+        "skills/rust-panic-safety": "f1c0f60cea089c07cdce00b51b71a495395deb1c",
+        "skills/rust-lints": "3ee064b68c4019f8177642f4cd6101eb523b1af3",
+        "skills/rust-security": "5b5c228c1566ab3e1b26ebf1c02584917eef77a8",
+        "skills/rust-networking": "86eb23e3ce8fdbf02791c0b9cfb838300840f509",
+        "skills/rust-wasm": "b5e5ffff786e4f551891e436ee5a8dcea7f78e1a"
+      },
+      "feeds": [
+        "references/shared-core.md",
+        "references/release.md",
+        "references/tui-cli.md",
+        "references/web.md",
+        "../rust-code-quality/SKILL.md"
+      ]
+    },
+    "S4": {
+      "repo": "chrisgliddon/bevy-skills",
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "reviewed": "2026-12-23",
+      "license": "MIT",
+      "license_files": {
+        "LICENSE": "b7a5509e9ac21c235e81ee0b1e53d2e1c5e91142"
+      },
+      "paths": {
+        "skills": "f8a9c68b6a8d0866b0a3a06fdacf04e88a61af77"
+      },
+      "feeds": [
+        "references/bevy.md",
+        "templates/game"
+      ]
+    },
+    "S5": {
+      "repo": "blacktop/dotfiles",
+      "commit": "53785ba57c745445706ecc9eb713210906429323",
+      "reviewed": "2026-12-23",
+      "license": "none stated: do not copy",
+      "license_files": {},
+      "paths": {
+        "ai/skills/ratatui-tui": "cd7c4e01176258b85b43ef9be86aefe1644689d9"
+      },
+      "feeds": [
+        "references/tui-cli.md"
+      ]
+    }
+  },
+  "crates_tested": {
+    "tauri": "2.13.1",
+    "dioxus": "0.7.10",
+    "slint": "1.19.1",
+    "gpui-kit": "1.1.0",
+    "uniffi": "0.33.0",
+    "ratatui": "0.30.2",
+    "axum": "0.8.9",
+    "bevy": "0.20.1"
+  }
+}

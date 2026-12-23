@@ -1,0 +1,23 @@
+{
+  "name": "rust-agent-skills",
+  "version": "1.0.0",
+  "description": "Two agent skills for Rust: rust-app-builder picks a stack and ships desktop, mobile, web, terminal and game apps; rust-code-quality covers writing and reviewing Rust.",
+  "author": {
+    "name": "9HEAVEN"
+  },
+  "homepage": "https://github.com/9heaven/rust-agent-skills",
+  "repository": "https://github.com/9heaven/rust-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "rust",
+    "tauri",
+    "dioxus",
+    "slint",
+    "gpui",
+    "uniffi",
+    "ratatui",
+    "axum",
+    "bevy",
+    "agent-skills"
+  ]
+}

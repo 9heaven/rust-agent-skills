@@ -1,0 +1,10 @@
+target/
+Cargo.lock
+node_modules/
+__pycache__/
+*.pyc
+.env
+*.jks
+*.keystore
+*.key
+*.p12

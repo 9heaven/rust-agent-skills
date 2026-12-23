@@ -1,0 +1,17 @@
+import { Button, ListView, VerticalBox } from "std-widgets.slint";
+
+export struct Row { id: int, name: string }
+
+export global AppData { in property <[Row]> rows; }
+export global Logic { callback add(); }
+
+export component MainWindow inherits Window {
+    title: "Demo";
+    preferred-width: 360px;
+    preferred-height: 240px;
+    VerticalBox {
+        Text { text: "Rows: \{AppData.rows.length}"; }
+        ListView { for row in AppData.rows: Text { text: row.name; } }
+        Button { text: "Add"; clicked => { Logic.add(); } }
+    }
+}
